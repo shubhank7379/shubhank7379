@@ -1,22 +1,28 @@
 
-<!-- ================= HEADER ================= -->
+<!-- ===================================================== -->
+<!--             SHUBHANKAR SRIVASTAVA                     -->
+<!--                 PROFILE README                        -->
+<!-- ===================================================== -->
 
 <h1 align="center">Hi 👋, I'm Shubhankar Srivastava</h1>
 
 <h3 align="center">
-  Data Analyst | Python | SQL | Power BI | AI & Machine Learning
+  Data Analyst | Business Intelligence | Python | SQL | AI & Machine Learning
 </h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Turning+Data+into+Meaningful+Insights;Building+Interactive+Dashboards;Exploring+AI+%26+Machine+Learning;Learning+Something+New+Every+Day" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&pause=1000&color=36BCF7&center=true&vCenter=true&width=700&lines=Turning+Raw+Data+into+Actionable+Insights;Building+Interactive+Business+Dashboards;Exploring+Machine+Learning+%26+Generative+AI;Solving+Real-World+Problems+with+Data" alt="Typing SVG" />
 </p>
 
 <p align="center">
   <a href="https://github.com/shubhank7379">
-    <img src="https://img.shields.io/badge/GitHub-Shubhankar-181717?style=for-the-badge&logo=github" />
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
   <a href="https://linkedin.com/in/shubhank7379">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" />
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="mailto:shubhanakarsrivastava1122@gmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
 </p>
 
@@ -24,149 +30,245 @@
 
 ## 👨‍💻 About Me
 
-I'm a Computer Science and Engineering graduate with a strong interest in Data Analytics, Business Intelligence, and AI-driven solutions.
+I'm a Computer Science and Engineering graduate passionate about **Data Analytics, Business Intelligence, and AI-driven solutions**.
 
-I enjoy working with data, discovering meaningful patterns, solving business problems, and transforming raw information into actionable insights.
+I enjoy transforming raw data into meaningful insights, identifying business trends, solving analytical problems, and building interactive dashboards that support data-driven decision-making.
 
 - 🎓 B.Tech in Computer Science & Engineering from KIIT University.
 - 📊 Completed 6-month Data Analytics training at QSpiders.
-- 💻 Experienced in Python, SQL, Excel, and Power BI.
-- 🤖 Exploring Machine Learning, Generative AI, and AI-powered analytics.
-- 📈 Interested in building data-driven dashboards and end-to-end analytics solutions.
-- 🌱 Continuously learning and improving my technical and problem-solving skills.
-- 🤝 Believe in teamwork, adaptability, and continuous learning.
+- 💻 Hands-on experience with Python, SQL, Excel, and Power BI.
+- 📈 Interested in Exploratory Data Analysis, Business Intelligence, and Data Visualization.
+- 🤖 Exploring Machine Learning and Generative AI applications.
+- 🚀 Built end-to-end analytics projects involving data processing, customer segmentation, and AI-powered business intelligence.
+- 🌱 Believe in continuous learning, problem-solving, and teamwork.
 
-**My goal:** To bridge the gap between data and business decisions through technology, analytical thinking, and continuous learning.
+**My approach:** Learn by building, solve problems through analytical thinking, and turn data into meaningful business decisions.
 
 ---
 
-## 🛠️ Tech Stack & Tools
+## 🛠️ Technical Skills
 
 ### Programming & Data Analysis
+
 <p>
-  <img src="https://skillicons.dev/icons?i=python,java,mysql" />
+  <img src="https://skillicons.dev/icons?i=python,java" />
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
 </p>
 
 <p>
   <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" />
   <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" />
-  <img src="https://img.shields.io/badge/PySpark-E25A1C?style=flat-square&logo=apachespark&logoColor=white" />
+  <img src="https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white" />
 </p>
 
 ### Data Visualization & Business Intelligence
+
 <p>
-  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black" />
-  <img src="https://img.shields.io/badge/Microsoft_Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white" />
-  <img src="https://img.shields.io/badge/Plotly-3F4F75?style=flat-square&logo=plotly&logoColor=white" />
-  <img src="https://img.shields.io/badge/Matplotlib-11557C?style=flat-square&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" />
+  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" />
+  <img src="https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&logo=plotly&logoColor=white" />
 </p>
 
-### AI, Machine Learning & Development
+### Machine Learning & Generative AI
+
 <p>
-  <img src="https://skillicons.dev/icons?i=tensorflow,git,github,vscode,linux,docker" />
+  <img src="https://img.shields.io/badge/Machine_Learning-102C57?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Generative_AI-412991?style=for-the-badge&logo=openai&logoColor=white" />
+  <img src="https://img.shields.io/badge/Google_Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" />
 </p>
+
+### Tools & Version Control
+
 <p>
-  <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" />
-  <img src="https://img.shields.io/badge/Generative_AI-412991?style=flat-square&logo=openai&logoColor=white" />
-  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" />
-  <img src="https://img.shields.io/badge/Gemini_AI-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" />
+  <img src="https://skillicons.dev/icons?i=git,github,vscode" />
 </p>
 
 ---
 
 ## 🚀 Featured Projects
 
-### 1. AI-Powered Business Intelligence System
-**Python | SQL | Machine Learning | Streamlit | Gemini AI | Plotly**
+### 1. AI-Powered Business Intelligence & Customer Analytics Platform
 
-- Developed an end-to-end Business Intelligence application using real-world retail transaction data.
-- Processed and cleaned over 1 million transaction records.
-- Implemented RFM analysis and K-Means clustering for customer segmentation.
-- Built interactive dashboards for revenue, customer, and country-level analytics.
+<sub>Python | SQL | Pandas | NumPy | Machine Learning | Streamlit | Plotly | Google Gemini AI</sub>
+
+An end-to-end Business Intelligence platform built using the Online Retail II dataset to analyze business performance, customer purchasing behavior, and revenue trends.
+
+**Key Features:**
+- Processed over 1 million retail transaction records.
+- Performed data cleaning, quality checks, and exploratory data analysis.
+- Implemented SQL-based business analytics.
+- Developed RFM analysis for customer segmentation.
+- Applied K-Means clustering to identify customer purchasing patterns.
+- Performed cohort analysis and customer retention analysis.
 - Implemented monthly revenue anomaly detection.
-- Integrated a Generative AI assistant using Google Gemini to answer business questions.
+- Developed an interactive Streamlit dashboard with business KPIs.
+- Integrated a Google Gemini-powered AI assistant for natural-language business questions.
 
-### 2. SaaS Subscription Analytics Dashboard
-**Python | MySQL | Power BI | DAX | Pandas**
+**Key Results:**
 
-[View Repository](https://github.com/shubhank7379/SaaS-Subscription-Analytics-Dashboard)
+| Business Metric | Result |
+|---|---:|
+| Total Revenue | £20.47 Million |
+| Total Orders | 40,077 |
+| Identified Customers | 5,878 |
+| Average Order Value | £510.92 |
+| Countries Analyzed | 43 |
 
-- Built an end-to-end analytics workflow for a simulated SaaS business.
-- Analyzed Monthly Recurring Revenue (MRR), customer churn, and retention.
-- Performed cohort analysis and RFM-based customer segmentation.
-- Designed an interactive two-page Power BI dashboard.
-- Used SQL and Python to extract business insights.
-
-### 3. Blinkit Sales Analysis Dashboard
-**Power BI | DAX | Excel | Power Query**
-
-[View Repository](https://github.com/shubhank7379/Blinkit-clone-Power-bi-dashboard)
-
-- Developed an interactive sales analytics dashboard simulating a quick-commerce business.
-- Created KPIs for total sales, average sales, item count, and customer ratings.
-- Analyzed outlet performance, product categories, and sales distribution.
-- Implemented DAX measures, slicers, and interactive dashboard features.
-
-### 4. Live Weather Application
-**HTML | CSS | JavaScript | OpenWeather API**
-
-[View Repository](https://github.com/shubhank7379/live-weather)
-
-- Developed a web-based weather application.
-- Integrated a weather API to retrieve live weather information.
-- Designed a responsive interface using HTML, CSS, and JavaScript.
-
-### 5. Digital Clock
-**HTML | CSS | JavaScript**
-
-[View Repository](https://github.com/shubhank7379/digital-clock)
-
-- Created a real-time digital clock using JavaScript.
-- Designed a simple and responsive user interface.
+<p>
+  <a href="https://github.com/shubhank7379/ai-powered-business-intelligence">
+    <img src="https://img.shields.io/badge/Source_Code-GitHub-181717?style=for-the-badge&logo=github" />
+  </a>
+  <a href="https://ai-powered-business-analytics-dashboard.streamlit.app/">
+    <img src="https://img.shields.io/badge/Live_Dashboard-Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" />
+  </a>
+</p>
 
 ---
 
-## 📊 GitHub Statistics
+### 2. Ear-Based Person Identification Using Transfer Learning
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=shubhank7379&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=shubhank7379&layout=compact&theme=tokyonight&hide_border=true" height="165" />
+<sub>Deep Learning | Transfer Learning | CNN | EfficientNetB0 | DenseNet121 | ResNet50 | VGG19 | MobileNetV2</sub>
+
+A comparative deep learning project exploring ear-based biometric identification using transfer learning architectures.
+
+**Key Highlights:**
+- Explored ear images as biometric features for person identification.
+- Implemented and compared multiple pre-trained CNN architectures.
+- Applied transfer learning to improve feature extraction and classification.
+- Evaluated model performance using classification accuracy.
+
+**Model Comparison:**
+
+| Model | Accuracy |
+|---|---:|
+| EfficientNetB0 | 100% |
+| DenseNet121 | 100% |
+| ResNet50 | 99.39% |
+| VGG19 | 99.24% |
+| MobileNetV2 | 98.49% |
+
+*These are the experimental results obtained in the project.*
+
+---
+
+### 3. SaaS Subscription Analytics Dashboard
+
+<sub>Power BI | SQL | Python | Data Analytics</sub>
+
+An analytics project focused on understanding SaaS subscription performance through business metrics and interactive reporting.
+
+- Explored subscription-related business performance.
+- Focused on customer and revenue analytics.
+- Developed an interactive Power BI dashboard.
+
+<p>
+  <a href="https://github.com/shubhank7379/SaaS-Subscription-Analytics-Dashboard">
+    <img src="https://img.shields.io/badge/View_Repository-GitHub-181717?style=for-the-badge&logo=github" />
+  </a>
 </p>
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=shubhank7379&theme=tokyonight&hide_border=true" />
+---
+
+### 4. Blinkit Sales Analysis Dashboard
+
+<sub>Power BI | DAX | Excel | Power Query</sub>
+
+An interactive sales dashboard simulating a quick-commerce business environment.
+
+- Analyzed sales performance and product categories.
+- Created business KPIs and interactive visualizations.
+- Used DAX measures, filters, and Power Query.
+- Explored outlet-level and product-level sales performance.
+
+<p>
+  <a href="https://github.com/shubhank7379/Blinkit-clone-Power-bi-dashboard">
+    <img src="https://img.shields.io/badge/View_Repository-GitHub-181717?style=for-the-badge&logo=github" />
+  </a>
+</p>
+
+---
+
+### 5. Live Weather Application
+
+<sub>HTML | CSS | JavaScript | OpenWeather API</sub>
+
+- Developed a weather application using a live weather API.
+- Retrieved and displayed weather information.
+- Created a responsive and user-friendly interface.
+
+<p>
+  <a href="https://github.com/shubhank7379/live-weather">
+    <img src="https://img.shields.io/badge/View_Repository-GitHub-181717?style=for-the-badge&logo=github" />
+  </a>
+</p>
+
+---
+
+### 6. Digital Clock
+
+<sub>HTML | CSS | JavaScript</sub>
+
+- Developed a real-time digital clock.
+- Used JavaScript for dynamic time updates.
+- Designed a simple and responsive interface.
+
+<p>
+  <a href="https://github.com/shubhank7379/digital-clock">
+    <img src="https://img.shields.io/badge/View_Repository-GitHub-181717?style=for-the-badge&logo=github" />
+  </a>
 </p>
 
 ---
 
 ## 🎓 Education & Training
 
-**Bachelor of Technology – Computer Science & Engineering**  
-Kalinga Institute of Industrial Technology (KIIT)  
+**Bachelor of Technology – Computer Science & Engineering**
+
+Kalinga Institute of Industrial Technology (KIIT University)
+
 2022 – 2026 | CGPA: 8.46/10
 
-**Data Analytics Training – QSpiders**  
+**Data Analytics Training – QSpiders**
+
 6-Month Training | Completed May 2026
+
+---
+
+## 📊 GitHub Analytics
+
+<p align="center">
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=shubhank7379&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shubhank7379&layout=compact&theme=tokyonight&hide_border=true" />
+</p>
+
+<p align="center">
+  <img width="70%" src="https://streak-stats.demolab.com?user=shubhank7379&theme=tokyonight&hide_border=true" />
+</p>
 
 ---
 
 ## 🤝 Let's Connect
 
-I'm always interested in connecting with people, learning new technologies, collaborating on projects, and exploring opportunities in data and technology.
+I'm always open to connecting with professionals, collaborating on interesting projects, sharing knowledge, and exploring opportunities in Data Analytics, Business Intelligence, and AI.
 
 <p align="center">
   <a href="https://github.com/shubhank7379">
-    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github" />
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
   <a href="https://linkedin.com/in/shubhank7379">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" />
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="mailto:shubhanakarsrivastava1122@gmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
 </p>
 
 <p align="center">
-  <b>⭐ Thanks for visiting my profile! Let's learn, build, and grow together.</b>
+  <b>⭐ Thanks for visiting my profile!</b>
+  <br/>
+  <i>Keep Learning. Keep Building. Keep Growing.</i>
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=shubhank7379&label=Profile%20Views&color=blue&style=flat" alt="Profile views" />
+  <img src="https://komarev.com/ghpvc/?username=shubhank7379&label=Profile%20Views&color=blue&style=flat" alt="Profile Views" />
 </p>
