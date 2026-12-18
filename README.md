@@ -1,17 +1,17 @@
 
 <!-- ===================================================== -->
-<!--             SHUBHANKAR SRIVASTAVA                     -->
+<!--             SHUBHANKAR SRIVASTAVA                      -->
 <!--                 PROFILE README                        -->
 <!-- ===================================================== -->
 
 <h1 align="center">Hi 👋, I'm Shubhankar Srivastava</h1>
 
 <h3 align="center">
-  Data Analyst | Business Intelligence | Python | SQL | AI & Machine Learning
+  Data Analyst | Business Intelligence | Business Process Automation | Python | SQL | AI & Machine Learning
 </h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&pause=1000&color=36BCF7&center=true&vCenter=true&width=700&lines=Turning+Raw+Data+into+Actionable+Insights;Building+Interactive+Business+Dashboards;Exploring+Machine+Learning+%26+Generative+AI;Solving+Real-World+Problems+with+Data" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&pause=1000&color=36BCF7&center=true&vCenter=true&width=750&lines=Turning+Raw+Data+into+Actionable+Insights;Building+Interactive+Business+Dashboards;Automating+Business+Processes;Exploring+Machine+Learning+%26+Generative+AI;Solving+Real-World+Problems+with+Data" alt="Typing SVG" />
 </p>
 
 <p align="center">
@@ -21,7 +21,7 @@
   <a href="https://linkedin.com/in/shubhank7379">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
-  <a href="mailto:shubhanakarsrivastava1122@gmail.com">
+  <a href="mailto:shubhankarsrivastava1122@gmail.com">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
 </p>
@@ -30,19 +30,21 @@
 
 ## 👨‍💻 About Me
 
-I'm a Computer Science and Engineering graduate passionate about **Data Analytics, Business Intelligence, and AI-driven solutions**.
+I'm a Computer Science and Engineering graduate passionate about **Data Analytics, Business Intelligence, Business Process Automation, and AI-driven solutions**.
 
-I enjoy transforming raw data into meaningful insights, identifying business trends, solving analytical problems, and building interactive dashboards that support data-driven decision-making.
+I enjoy transforming raw data into meaningful insights, identifying business trends, solving analytical problems, automating repetitive business processes, and building interactive dashboards that support data-driven decision-making.
 
 - 🎓 B.Tech in Computer Science & Engineering from KIIT University.
 - 📊 Completed 6-month Data Analytics training at QSpiders.
 - 💻 Hands-on experience with Python, SQL, Excel, and Power BI.
 - 📈 Interested in Exploratory Data Analysis, Business Intelligence, and Data Visualization.
+- ⚙️ Experienced in building no-code business automation workflows using n8n.
+- 📋 Interested in business requirement analysis, process mapping, and workflow optimization.
 - 🤖 Exploring Machine Learning and Generative AI applications.
-- 🚀 Built end-to-end analytics projects involving data processing, customer segmentation, and AI-powered business intelligence.
+- 🚀 Built end-to-end projects involving data processing, customer segmentation, business automation, and AI-powered business intelligence.
 - 🌱 Believe in continuous learning, problem-solving, and teamwork.
 
-**My approach:** Learn by building, solve problems through analytical thinking, and turn data into meaningful business decisions.
+**My approach:** Learn by building, solve problems through analytical thinking, automate repetitive processes, and turn data into meaningful business decisions.
 
 ---
 
@@ -67,6 +69,22 @@ I enjoy transforming raw data into meaningful insights, identifying business tre
   <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" />
   <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" />
   <img src="https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&logo=plotly&logoColor=white" />
+</p>
+
+### Business Process Automation
+
+<p>
+  <img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" />
+  <img src="https://img.shields.io/badge/Google_Forms-7248B9?style=for-the-badge&logo=googleforms&logoColor=white" />
+  <img src="https://img.shields.io/badge/Google_Sheets-34A853?style=for-the-badge&logo=googlesheets&logoColor=white" />
+  <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+</p>
+
+<p>
+  <img src="https://img.shields.io/badge/Workflow_Automation-0078D4?style=flat-square" />
+  <img src="https://img.shields.io/badge/Business_Process_Mapping-0052CC?style=flat-square" />
+  <img src="https://img.shields.io/badge/Requirement_Analysis-6A1B9A?style=flat-square" />
+  <img src="https://img.shields.io/badge/Data_Validation-2E7D32?style=flat-square" />
 </p>
 
 ### Machine Learning & Generative AI
@@ -94,6 +112,7 @@ I enjoy transforming raw data into meaningful insights, identifying business tre
 An end-to-end Business Intelligence platform built using the Online Retail II dataset to analyze business performance, customer purchasing behavior, and revenue trends.
 
 **Key Features:**
+
 - Processed over 1 million retail transaction records.
 - Performed data cleaning, quality checks, and exploratory data analysis.
 - Implemented SQL-based business analytics.
@@ -125,29 +144,77 @@ An end-to-end Business Intelligence platform built using the Online Retail II da
 
 ---
 
-### 2. Ear-Based Person Identification Using Transfer Learning
+### 2. AutoLead – Car Enquiry Management Automation
 
-<sub>Deep Learning | Transfer Learning | CNN | EfficientNetB0 | DenseNet121 | ResNet50 | VGG19 | MobileNetV2</sub>
+<sub>n8n | Google Forms | Google Sheets | Gmail | OAuth 2.0 | Business Process Automation</sub>
 
-A comparative deep learning project exploring ear-based biometric identification using transfer learning architectures.
+An end-to-end no-code business process automation system designed to streamline automobile dealership enquiry management, customer data validation, lead prioritization, and sales communication.
 
-**Key Highlights:**
-- Explored ear images as biometric features for person identification.
-- Implemented and compared multiple pre-trained CNN architectures.
-- Applied transfer learning to improve feature extraction and classification.
-- Evaluated model performance using classification accuracy.
+The project addresses business challenges such as manual data entry, delayed customer responses, unorganized enquiries, and inefficient sales follow-ups.
 
-**Model Comparison:**
+**Key Features:**
 
-| Model | Accuracy |
-|---|---:|
-| EfficientNetB0 | 100% |
-| DenseNet121 | 100% |
-| ResNet50 | 99.39% |
-| VGG19 | 99.24% |
-| MobileNetV2 | 98.49% |
+- Designed and implemented a nine-node automation workflow using n8n.
+- Integrated Google Forms for collecting customer enquiries.
+- Automated enquiry detection using a Google Sheets Trigger.
+- Implemented customer data validation using conditional logic and regular expressions.
+- Developed rule-based lead classification using purchase timelines.
+- Automated unique enquiry ID generation and centralized customer record management.
+- Automated personalized customer acknowledgement emails.
+- Implemented automated sales team notifications containing customer requirements and lead priority.
+- Documented business requirements, AS-IS and TO-BE processes, workflow architecture, and testing scenarios.
 
-*These are the experimental results obtained in the project.*
+**Lead Prioritization Logic:**
+
+| Purchase Timeline | Lead Priority |
+|---|---|
+| Within 7 days | 🔴 High Priority |
+| Within 8–30 days | 🟠 Medium Priority |
+| After 30 days / Just exploring | 🟢 Low Priority |
+
+**Workflow Architecture:**
+
+```mermaid
+flowchart TD
+    A[Google Forms] --> B[Google Sheets - Form Responses]
+    B --> C[Detect New Enquiry]
+    C --> D{Validate Customer Details}
+
+    D -->|Invalid| E[Stop Processing]
+    D -->|Valid| F{Categorize Customer}
+
+    F -->|Within 7 days| G[High Priority]
+    F -->|Within 8-30 days| H[Medium Priority]
+    F -->|After 30 days| I[Low Priority]
+
+    G --> J[Store Customer Enquiry]
+    H --> J
+    I --> J
+
+    J --> K[Send Customer Acknowledgement]
+    K --> L[Notify Sales Team]
+```
+
+**Expected Business Benefits:**
+
+- Reduced repetitive manual data entry.
+- Faster customer acknowledgement.
+- Improved lead organization and prioritization.
+- Centralized customer enquiry management.
+- More efficient sales follow-up processes.
+- Improved operational consistency.
+
+<p>
+  <a href="https://github.com/shubhank7379/AutoLead-Car-Enquiry-Automation">
+    <img src="https://img.shields.io/badge/View_Repository-GitHub-181717?style=for-the-badge&logo=github" />
+  </a>
+  <a href="https://github.com/shubhank7379/AutoLead-Car-Enquiry-Automation/tree/main/documentation">
+    <img src="https://img.shields.io/badge/Project_Documentation-0078D4?style=for-the-badge&logo=readthedocs&logoColor=white" />
+  </a>
+  <a href="https://github.com/shubhank7379/AutoLead-Car-Enquiry-Automation/tree/main/workflow">
+    <img src="https://img.shields.io/badge/n8n_Workflow-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" />
+  </a>
+</p>
 
 ---
 
@@ -188,7 +255,34 @@ An interactive sales dashboard simulating a quick-commerce business environment.
 
 ---
 
-### 5. Live Weather Application
+### 5. Ear-Based Person Identification Using Transfer Learning
+
+<sub>Deep Learning | Transfer Learning | CNN | EfficientNetB0 | DenseNet121 | ResNet50 | VGG19 | MobileNetV2</sub>
+
+A comparative deep learning project exploring ear-based biometric identification using transfer learning architectures.
+
+**Key Highlights:**
+
+- Explored ear images as biometric features for person identification.
+- Implemented and compared multiple pre-trained CNN architectures.
+- Applied transfer learning to improve feature extraction and classification.
+- Evaluated model performance using classification accuracy.
+
+**Model Comparison:**
+
+| Model | Accuracy |
+|---|---:|
+| EfficientNetB0 | 100% |
+| DenseNet121 | 100% |
+| ResNet50 | 99.39% |
+| VGG19 | 99.24% |
+| MobileNetV2 | 98.49% |
+
+*These are the experimental results obtained in the project.*
+
+---
+
+### 6. Live Weather Application
 
 <sub>HTML | CSS | JavaScript | OpenWeather API</sub>
 
@@ -204,7 +298,7 @@ An interactive sales dashboard simulating a quick-commerce business environment.
 
 ---
 
-### 6. Digital Clock
+### 7. Digital Clock
 
 <sub>HTML | CSS | JavaScript</sub>
 
@@ -249,7 +343,7 @@ Kalinga Institute of Industrial Technology (KIIT University)
 
 ## 🤝 Let's Connect
 
-I'm always open to connecting with professionals, collaborating on interesting projects, sharing knowledge, and exploring opportunities in Data Analytics, Business Intelligence, and AI.
+I'm always open to connecting with professionals, collaborating on interesting projects, sharing knowledge, and exploring opportunities in Data Analytics, Business Analysis, Business Intelligence, Process Automation, and AI.
 
 <p align="center">
   <a href="https://github.com/shubhank7379">
@@ -258,7 +352,7 @@ I'm always open to connecting with professionals, collaborating on interesting p
   <a href="https://linkedin.com/in/shubhank7379">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
-  <a href="mailto:shubhanakarsrivastava1122@gmail.com">
+  <a href="mailto:shubhankarsrivastava1122@gmail.com">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
 </p>
